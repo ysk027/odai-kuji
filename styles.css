@@ -56,15 +56,10 @@ body {
   text-align: center;
 }
 
-.age-warning,
 .age-question {
   margin: 0;
   font-size: 1rem;
   line-height: 1.8;
-}
-
-.age-warning {
-  color: #ffb5ce;
 }
 
 .age-question {
